@@ -80,6 +80,7 @@ The action outputs the following, which can be referenced via bindings in later 
 
 | Output | Description |
 |---|---|
+| SetId | Brickset's internal numeric ID for the set. |
 | Name | The set's name, e.g. "Millennium Falcon". |
 | SetNumber | The resolved set number including variant suffix, e.g. "71043-1". |
 | Year | The year the set was released. |
@@ -103,6 +104,11 @@ The action outputs the following, which can be referenced via bindings in later 
 | DimensionsWeight | The packaging weight in grams. |
 | Ean | The set's EAN barcode. |
 | Upc | The set's UPC barcode. |
+| RetailPriceUs | The US retail price in USD, as reported by LEGO.com. |
+| RetailPriceUk | The UK retail price in GBP, as reported by LEGO.com. |
+| RetailPriceCa | The Canadian retail price in CAD, as reported by LEGO.com. |
+| RetailPriceDe | The German retail price in EUR, as reported by LEGO.com. |
+| LastUpdated | When Brickset's data for this set was last updated. |
 | RawResponse | The full, unprocessed JSON response returned by the Brickset API. |
 
 ### Search Sets
@@ -121,7 +127,7 @@ The action outputs the following, which can be referenced via bindings in later 
 | Output | Description |
 |---|---|
 | MatchCount | The total number of sets matching the search, as reported by Brickset (may exceed the page size). |
-| Sets | The page of matching sets returned, summarised (SetNumber, Name, Year, Theme, Subtheme, Pieces, Minifigs, ThumbnailUrl, BricksetUrl, Rating). |
+| Sets | The page of matching sets returned, summarised (SetNumber, Name, Year, Theme, Subtheme, Pieces, Minifigs, ThumbnailUrl, BricksetUrl, Rating, RetailPriceUs, RetailPriceUk, RetailPriceCa, RetailPriceDe). |
 | RawResponse | The full, unprocessed JSON response returned by the Brickset API. |
 
 ## Compatibility
