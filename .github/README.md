@@ -54,15 +54,12 @@ The connection's **API Key** field is marked sensitive, so instead of entering t
 }
 ```
 
+The **API Key** field already defaults to `$Umbraco:Automate:Secrets:BricksetApiKey`, so once this is set you can leave the field as-is when creating the connection below — no need to paste the reference in manually.
 
 ### 3. Create the connection in the backoffice
 
 1. Go to **Automate → Connections** and create a new **Brickset** connection.
-2. Give the connection a name and enter your **API Key** — either the key itself, or, if you stored it in `appsettings.json` above, this reference:
-
-   ```
-   $Umbraco:Automate:Secrets:BricksetApiKey
-   ```
+2. Give the connection a name and enter your **API Key** — either the key itself, or, if you stored it in `appsettings.json` above, the reference `$Umbraco:Automate:Secrets:BricksetApiKey` (the field's default value).
 3. Click **Test connection** to verify. This requests a well-known set to confirm the API key is valid.
 
 
