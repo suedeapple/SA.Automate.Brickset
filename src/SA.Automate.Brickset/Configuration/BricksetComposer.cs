@@ -20,10 +20,11 @@ public class BricksetComposer : IComposer
         builder.WithCollectionBuilder<ConnectionTypeCollectionBuilder>()
             .Add<BricksetConnectionType>();
 
-        // Register the Get Set By Number and Search Sets actions so they are available
-        // in Umbraco Automate workflows
+        // Register the Get Set By Number, Search Sets, and Save Set To Content actions so they
+        // are available in Umbraco Automate workflows
         builder.WithCollectionBuilder<ActionCollectionBuilder>()
             .Add<GetSetByNumberAction>()
-            .Add<SearchSetsAction>();
+            .Add<SearchSetsAction>()
+            .Add<SaveSetToContentAction>();
     }
 }
